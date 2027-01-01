@@ -15,7 +15,7 @@ Moro em São Paulo e curso Ciência da Computação.
 **[RPA Bridge](https://github.com/bruno-moura24/rpa-bridge)** (protótipo)<br>
 Uma API para um sistema que só funciona pela tela. Os pedidos entram em uma fila, e um robô preenche o sistema, tenta de novo quando algo falha e confere antes de cadastrar para não duplicar.<br>
 `Python` `FastAPI` `Playwright` `PostgreSQL` `Docker Compose`<br>
-[Como funciona](https://bruno-moura24.github.io/portfolio-v2/projetos/rpa-bridge/)
+[Como funciona](https://bruno-moura24.github.io/portfolio-v2/projetos/rpa-bridge/) &nbsp;&nbsp; [![Selo OpenSSF Best Practices, nível passing](https://www.bestpractices.dev/projects/19127/badge)](https://www.bestpractices.dev/projects/19127)
 
 **[repo-checkup](https://github.com/bruno-moura24/repo-checkup)** (em uso)<br>
 Toda semana, instala meus projetos Python do zero e roda os testes. Se um deles quebra, abre uma issue; quando volta a funcionar, fecha. [Veja um caso real](https://github.com/bruno-moura24/chatbot_local_personalidade/issues/1).<br>
