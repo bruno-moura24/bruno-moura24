@@ -12,6 +12,15 @@ Moro em São Paulo e curso Ciência da Computação.
 
 ## Projetos
 
+**[RPA Bridge](https://github.com/bruno-moura24/rpa-bridge)** (protótipo)<br>
+Uma API para um sistema que só funciona pela tela. Os pedidos entram em uma fila, e um robô preenche o sistema, tenta de novo quando algo falha e confere antes de cadastrar para não duplicar.<br>
+`Python` `FastAPI` `Playwright` `PostgreSQL` `Docker Compose`<br>
+[Como funciona](https://bruno-moura24.github.io/portfolio-v2/projetos/rpa-bridge/)
+
+**[repo-checkup](https://github.com/bruno-moura24/repo-checkup)** (em uso)<br>
+Toda semana, instala meus projetos Python do zero e roda os testes. Se um deles quebra, abre uma issue; quando volta a funcionar, fecha. [Veja um caso real](https://github.com/bruno-moura24/chatbot_local_personalidade/issues/1).<br>
+`Python` `GitHub API` `GitHub Actions` `GitHub App`
+
 **[Hand Gesture AI](https://github.com/bruno-moura24/hand-gesture-ai)** (estudo)<br>
 Reconhece, pela webcam, os números de 0 a 5 mostrados com a mão. Cobre o ciclo completo: coleta dos dados, treino e uso em tempo real.<br>
 `Python` `MediaPipe` `OpenCV` `scikit-learn`<br>
@@ -29,6 +38,6 @@ Coleta os títulos dos vídeos de um canal do YouTube, classifica cada um por te
 
 ## Com o que trabalho
 
-- **Backend e RPA:** Python, FastAPI, APIs REST, automação de processos, web scraping, integração com sistemas externos
+- **Backend e RPA:** Python, FastAPI, APIs REST, PostgreSQL, automação de processos com Playwright, web scraping, integração com sistemas externos
 - **IA aplicada:** LLMs locais com Ollama, embeddings, busca vetorial com FAISS, visão computacional
-- **Infraestrutura:** Docker, Docker Compose
+- **Infraestrutura:** Docker, Docker Compose, GitHub Actions
