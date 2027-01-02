@@ -18,8 +18,9 @@ Uma API para um sistema que só funciona pela tela. Os pedidos entram em uma fil
 [Como funciona](https://bruno-moura24.github.io/portfolio-v2/projetos/rpa-bridge/) &nbsp;&nbsp; [![Selo OpenSSF Best Practices, nível passing](https://www.bestpractices.dev/projects/19127/badge)](https://www.bestpractices.dev/projects/19127)
 
 **[repo-checkup](https://github.com/bruno-moura24/repo-checkup)** (em uso)<br>
-Toda semana, instala meus projetos Python do zero e roda os testes. Se um deles quebra, abre uma issue; quando volta a funcionar, fecha. [Veja um caso real](https://github.com/bruno-moura24/chatbot_local_personalidade/issues/1).<br>
-`Python` `GitHub API` `GitHub Actions` `GitHub App`
+Toda semana, instala projetos Python do zero e roda os testes. Se um deles quebra, abre uma issue; quando volta a funcionar, fecha. Está no GitHub Marketplace, e outras pessoas podem usar com um único arquivo.<br>
+`Python` `GitHub API` `GitHub Actions` `GitHub App`<br>
+[Como funciona](https://bruno-moura24.github.io/portfolio-v2/projetos/repo-checkup/) &nbsp;&nbsp; [GitHub Marketplace](https://github.com/marketplace/actions/repo-checkup) &nbsp;&nbsp; [Um caso real](https://github.com/bruno-moura24/chatbot_local_personalidade/issues/1)
 
 **[Hand Gesture AI](https://github.com/bruno-moura24/hand-gesture-ai)** (estudo)<br>
 Reconhece, pela webcam, os números de 0 a 5 mostrados com a mão. Cobre o ciclo completo: coleta dos dados, treino e uso em tempo real.<br>
